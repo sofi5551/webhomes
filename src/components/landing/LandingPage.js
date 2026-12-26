@@ -3,6 +3,7 @@ import Link from "next/link";
 import Seo from "@/components/Seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { breadcrumbSchema } from "@/lib/seo";
 
 const wrap = {
   maxWidth: "900px",
@@ -33,6 +34,10 @@ export default function LandingPage({ page }) {
         title={page.title}
         description={page.description}
         noindex={page.preview}
+        jsonLd={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: page.crumb, path: page.path },
+        ])}
       />
       <Navbar />
 
@@ -40,7 +45,7 @@ export default function LandingPage({ page }) {
       <section style={{ position: "relative", height: "clamp(240px, 38vw, 420px)", overflow: "hidden" }}>
         <Image
           src={page.image}
-          alt=""
+          alt={page.imageAlt || ""}
           fill
           priority
           style={{ objectFit: "cover", objectPosition: "center" }}

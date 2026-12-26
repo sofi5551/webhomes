@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BlogHero from "@/components/blog/BlogHero";
 import { publishedPosts } from "@/lib/blogPosts";
+import { breadcrumbSchema } from "@/lib/seo";
 
 // Set these to a photo in /public to show it behind the blog page title.
 const BLOG_HERO_IMAGE = "/blog-hero-door-wide.webp";
@@ -19,6 +20,10 @@ export default function BlogIndex({ posts }) {
     <>
       <Seo
         path="/blog"
+        jsonLd={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Blog", path: "/blog" },
+        ])}
         title="Webhomes Blog | Guides for Selling Your House"
         description="Plain-language guides for homeowners thinking about selling: what selling as-is means, how a cash sale works and what to sort out first."
       />

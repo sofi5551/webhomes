@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import Toast from "@/components/Toast";
+import { trackLead } from "@/lib/track";
 
 const MAX_PHOTOS = 10;
 const MAX_DIMENSION = 1280;
@@ -245,6 +246,7 @@ export default function OfferHero() {
       });
       const json = await res.json();
       if (json.success) {
+        trackLead("get_my_offer");
         showToast({
           type: "success",
           message:

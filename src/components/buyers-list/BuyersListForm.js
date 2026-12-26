@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import Toast from "@/components/Toast";
+import { trackLead } from "@/lib/track";
 
 export default function BuyersListForm() {
   const ref = useRef(null);
@@ -44,6 +45,7 @@ export default function BuyersListForm() {
       });
       const json = await res.json();
       if (json.success) {
+        trackLead("buyers_list");
         setToast({
           type: "success",
           message: "You've been added to our buyers list! We'll be in touch.",

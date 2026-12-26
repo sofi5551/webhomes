@@ -3,7 +3,8 @@ import Seo from "@/components/Seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BlogHero from "@/components/blog/BlogHero";
-import { SITE_URL, SITE_NAME } from "@/lib/seo";
+import { publishedPosts } from "@/lib/blogPosts";
+import { SITE_URL, SITE_NAME, breadcrumbSchema } from "@/lib/seo";
 
 const body = {
   color: "#333",
@@ -29,14 +30,23 @@ function formatDate(iso) {
 }
 
 export default function BlogArticle({ post }) {
+  // Two other articles to link to, so every article is linked from several pages.
+  const index = publishedPosts.findIndex((p) => p.slug === post.slug);
+  const related = publishedPosts.length > 1
+    ? [1, 2]
+        .map((step) => publishedPosts[(Math.max(index, 0) + step) % publishedPosts.length])
+        .filter((p, i, arr) => p.slug !== post.slug && arr.findIndex((x) => x.slug === p.slug) === i)
+    : [];
+
   return (
     <>
       <Seo
         path={`/blog/${post.slug}`}
-        title={`${post.title} | Webhomes`}
+        title={post.title}
         description={post.description}
         noindex={post.preview}
-        jsonLd={{
+        jsonLd={[
+          {
           "@context": "https://schema.org",
           "@type": "Article",
           headline: post.title,
@@ -45,7 +55,13 @@ export default function BlogArticle({ post }) {
           mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
           author: { "@type": "Organization", name: SITE_NAME },
           publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
-        }}
+          },
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Blog", path: "/blog" },
+            { name: post.title, path: `/blog/${post.slug}` },
+          ]),
+        ]}
       />
       <Navbar />
 
@@ -98,6 +114,21 @@ export default function BlogArticle({ post }) {
               {post.cta.label}
             </Link>
           </div>
+
+          {related.length > 0 && (
+            <nav aria-label="More articles" style={{ marginTop: 48 }}>
+              <h2 style={h2}>Keep reading</h2>
+              <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gap: 12 }}>
+                {related.map((r) => (
+                  <li key={r.slug}>
+                    <Link href={`/blog/${r.slug}`} style={{ color: "#183961", fontWeight: 700, fontSize: "clamp(16px, 1.5vw, 19px)", textDecoration: "none" }}>
+                      {r.title} &rarr;
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
         </div>
       </article>
 

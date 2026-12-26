@@ -49,3 +49,17 @@ export const organizationSchema = {
   ],
   areaServed: BUSINESS.states.map((name) => ({ "@type": "State", name })),
 };
+
+// BreadcrumbList schema. items = [{ name, path }], first item should be Home.
+export function breadcrumbSchema(items) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: `${SITE_URL}${item.path === "/" ? "" : item.path}`,
+    })),
+  };
+}

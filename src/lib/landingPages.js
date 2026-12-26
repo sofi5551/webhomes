@@ -20,11 +20,13 @@ const HOW_IT_WORKS = [
 export const landingPages = {
   "sell-my-house-fast-tennessee": {
     path: "/sell-my-house-fast-tennessee",
+    crumb: "Sell My House in Tennessee",
     title: "Sell My House Fast in Tennessee | Cash Offer | Webhomes",
     description:
       "Selling a house in Tennessee? Get a no-obligation cash offer from Webhomes, a family-owned buyer. We buy as-is, so no repairs are needed.",
     h1: "Sell Your Tennessee House As-Is for Cash",
     image: "/tennessee-house.webp",
+    imageAlt: "A grey two-story house with a porch and a large green lawn",
     intro:
       "Webhomes is a family-owned real estate investment group that buys houses directly from homeowners in Tennessee. If you want to sell without repairs, listings or showings, we can look at your property and make you an offer.",
     stepsHeading: "How selling to Webhomes works in Tennessee",
@@ -44,11 +46,13 @@ export const landingPages = {
 
   "sell-inherited-house-as-is": {
     path: "/sell-inherited-house-as-is",
+    crumb: "Sell an Inherited House",
     title: "Sell an Inherited House As-Is | Cash Offer | Webhomes",
     description:
       "Inherited a house you don't want to keep or repair? Webhomes buys inherited properties as-is. Get a no-obligation offer range today.",
     h1: "Sell an Inherited House As-Is",
     image: "/home-7.webp",
+    imageAlt: "A red character house with a white porch and flowering bushes",
     intro:
       "Inheriting a house can mean repairs, taxes, utility bills and decisions you didn't plan for. If you would rather sell than manage it, Webhomes can make you a no-obligation offer on the property as it is.",
     stepsHeading: "What we do",
@@ -76,11 +80,13 @@ export const landingPages = {
 
   "sell-my-house-before-foreclosure": {
     path: "/sell-my-house-before-foreclosure",
+    crumb: "Selling Before Foreclosure",
     title: "Sell My House Before Foreclosure | Webhomes",
     description:
       "Behind on your mortgage and thinking of selling? Webhomes can give you a no-obligation cash offer range. Get in touch to see if we can help.",
     h1: "Selling Your House Before Foreclosure",
     image: "/quiet-street-house.webp",
+    imageAlt: "A light grey house with a front porch and a green lawn",
     intro:
       "If you are behind on your mortgage, time matters. Selling the house can be one option to explore. Webhomes buys houses as-is and can give you a no-obligation offer range.",
     stepsHeading: "How we can help",

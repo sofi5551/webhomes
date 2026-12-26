@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import Toast from "@/components/Toast";
+import { trackLead } from "@/lib/track";
 
 const labelStyle = {
   display: "block",
@@ -67,6 +68,7 @@ export default function HeroSection() {
       });
       const json = await res.json();
       if (json.success) {
+        trackLead("home_hero");
         setToast({
           type: "success",
           message:
