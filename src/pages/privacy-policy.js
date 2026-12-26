@@ -1,4 +1,4 @@
-import Head from "next/head";
+import Seo from "@/components/Seo";
 import { useRef, useState, useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import PolicyHero from "@/components/policy/PolicyHero";
@@ -60,9 +60,11 @@ function Fade({ children, style }) {
 export default function PrivacyPolicy() {
   return (
     <>
-      <Head>
-        <title>Privacy Policy | Webhomes</title>
-      </Head>
+      <Seo
+        path="/privacy-policy"
+        title="Privacy Policy | Webhomes"
+        description="Read how WEB HOMES LLC collects, uses and protects your information, including SMS consent and your privacy choices."
+      />
       <Navbar />
       <PolicyHero title="Privacy Policy" />
 

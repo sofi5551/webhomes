@@ -1,4 +1,4 @@
-import Head from "next/head";
+import Seo from "@/components/Seo";
 import { useRef, useState, useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import PolicyHero from "@/components/policy/PolicyHero";
@@ -72,9 +72,11 @@ function Fade({ children }) {
 export default function TermsConditions() {
   return (
     <>
-      <Head>
-        <title>Terms &amp; Conditions | Webhomes</title>
-      </Head>
+      <Seo
+        path="/terms-conditions"
+        title="Terms & Conditions | Webhomes"
+        description="Review the terms that govern the use of the Webhomes website and services, including SMS communications."
+      />
       <Navbar />
       <PolicyHero title="Terms & Conditions" />
 

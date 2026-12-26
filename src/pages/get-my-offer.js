@@ -1,4 +1,4 @@
-import Head from "next/head";
+import Seo from "@/components/Seo";
 import Navbar from "@/components/Navbar";
 import OfferHero from "@/components/get-my-offer/OfferHero";
 import {
@@ -13,13 +13,11 @@ import Footer from "@/components/Footer";
 export default function GetMyOffer() {
   return (
     <>
-      <Head>
-        <title>Get My Offer | Webhomes</title>
-        <meta
-          name="description"
-          content="Submit your property details to The Web Homes and get a no-obligation offer range. We buy houses as-is in FL, TN, AL, TX, GA, NC, SC and MI."
-        />
-      </Head>
+      <Seo
+        path="/get-my-offer"
+        title="Get a Cash Offer for Your House | Sell As-Is | Webhomes"
+        description="Tell us about your property and get a no-obligation cash offer range. We buy houses as-is in FL, TN, AL, TX, GA, NC, SC and MI. No repairs needed."
+      />
       <Navbar />
       <OfferHero />
       <AboutWebHomes />

@@ -1,4 +1,4 @@
-import Head from "next/head";
+import Seo from "@/components/Seo";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/home/HeroSection";
 import HowItWorks from "@/components/home/HowItWorks";
@@ -8,9 +8,11 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <>
-      <Head>
-        <title>Webhomes | We Buy Homes All Over The USA</title>
-      </Head>
+      <Seo
+        path="/"
+        title="We Buy Houses for Cash | Sell Your House Fast | Webhomes"
+        description="Sell your house as-is for cash. Get a free, no-obligation offer from Webhomes, with no repairs needed. We buy houses in FL, TN, AL, TX, GA, NC, SC and MI."
+      />
       <Navbar />
       <HeroSection />
       <HowItWorks />
