@@ -264,6 +264,16 @@ export default function Footer() {
                     info@thewebhomes.com
                   </a>
                 </div>
+                <p
+                  style={{
+                    color: "white",
+                    fontSize: "clamp(12px, 1.1vw, 14px)",
+                    lineHeight: "1.7",
+                    margin: 0,
+                  }}
+                >
+                  Buying houses in FL, TN, AL, TX, GA, NC, SC and MI.
+                </p>
               </div>
             </div>
           </div>

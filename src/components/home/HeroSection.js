@@ -113,7 +113,7 @@ export default function HeroSection() {
       >
         {/* Background image */}
         <Image
-          src="/home-2.png"
+          src="/home-2.webp"
           alt="Real estate background"
           fill
           priority

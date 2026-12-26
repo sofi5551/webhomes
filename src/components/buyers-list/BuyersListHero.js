@@ -10,7 +10,7 @@ export default function BuyersListHero() {
       }}
     >
       <Image
-        src="/home-4.png"
+        src="/home-4.webp"
         alt="Join Our Buyers List"
         fill
         priority

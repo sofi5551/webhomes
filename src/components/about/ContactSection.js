@@ -252,7 +252,7 @@ export default function ContactSection() {
             }}
           >
             <Image
-              src="/home-3.png"
+              src="/home-3.webp"
               alt="Webhomes"
               fill
               style={{ objectFit: "cover", objectPosition: "center" }}

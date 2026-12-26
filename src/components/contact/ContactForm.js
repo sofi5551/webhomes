@@ -327,7 +327,7 @@ export default function ContactForm() {
             }}
           >
             <Image
-              src="/home-3.png"
+              src="/home-3.webp"
               alt="Webhomes Contact"
               fill
               style={{ objectFit: "cover", objectPosition: "center" }}

@@ -10,7 +10,7 @@ export default function ContactHero() {
       }}
     >
       <Image
-        src="/home-6.png"
+        src="/home-6.webp"
         alt="Contact Us"
         fill
         priority

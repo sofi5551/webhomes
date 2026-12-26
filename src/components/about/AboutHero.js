@@ -11,7 +11,7 @@ export default function AboutHero() {
     >
       {/* Background image */}
       <Image
-        src="/home-about-1.png"
+        src="/home-about-1.webp"
         alt="About Webhomes"
         fill
         priority

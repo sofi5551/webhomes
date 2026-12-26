@@ -2,7 +2,7 @@ import Head from "next/head";
 import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE } from "@/lib/seo";
 
 // Head tags only (title, description, canonical, social). No visible content.
-export default function Seo({ title, description, path = "/", noindex = false }) {
+export default function Seo({ title, description, path = "/", noindex = false, jsonLd }) {
   const url = `${SITE_URL}${path === "/" ? "" : path}`;
   const image = `${SITE_URL}${DEFAULT_OG_IMAGE}`;
 
@@ -23,6 +23,14 @@ export default function Seo({ title, description, path = "/", noindex = false })
       <meta name="twitter:title" content={title} />
       {description && <meta name="twitter:description" content={description} />}
       <meta name="twitter:image" content={image} />
+
+      {jsonLd && (
+        <script
+          type="application/ld+json"
+          key="jsonld"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      )}
     </Head>
   );
 }

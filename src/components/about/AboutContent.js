@@ -128,7 +128,7 @@ export default function AboutContent() {
         }}
       >
         <Image
-          src="/home-about-2.png"
+          src="/home-about-2.webp"
           alt="Webhomes property"
           fill
           style={{ objectFit: "cover", objectPosition: "left center" }}

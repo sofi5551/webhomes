@@ -244,7 +244,7 @@ export default function BuyersListForm() {
             }}
           >
             <Image
-              src="/home-5.png"
+              src="/home-5.webp"
               alt="Webhomes Buyers List"
               fill
               style={{ objectFit: "cover", objectPosition: "center" }}

@@ -10,7 +10,7 @@ export default function PolicyHero({ title }) {
       }}
     >
       <Image
-        src="/lock.png"
+        src="/lock.webp"
         alt={title}
         fill
         priority
