@@ -5,7 +5,7 @@ export const DEFAULT_OG_IMAGE = "/og-image.jpg";
 
 // Google Tag Manager container (public ID, not a secret). Analytics, Meta Pixel
 // and other tags are managed inside Tag Manager, not in this code.
-export const GTM_ID = "GTM-NKHHGC3K";
+export const GTM_ID = "GTM-543RCZWK";
 
 // Contact details already shown on the site. No address is published,
 // so none is included here (add one only when the business wants it public).
