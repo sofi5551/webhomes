@@ -3,6 +3,7 @@ import { organizationSchema } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/home/HeroSection";
 import HowItWorks from "@/components/home/HowItWorks";
+import HelpCards from "@/components/home/HelpCards";
 import Testimonials from "@/components/home/Testimonials";
 import Footer from "@/components/Footer";
 
@@ -18,6 +19,7 @@ export default function Home() {
       <Navbar />
       <HeroSection />
       <HowItWorks />
+      <HelpCards />
       <Testimonials />
       <Footer />
     </>
