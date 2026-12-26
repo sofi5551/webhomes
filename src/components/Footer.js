@@ -59,6 +59,7 @@ const quickLinks = [
   { label: "Sell My House in Tennessee", href: "/sell-my-house-fast-tennessee" },
   { label: "Sell an Inherited House", href: "/sell-inherited-house-as-is" },
   { label: "Selling Before Foreclosure", href: "/sell-my-house-before-foreclosure" },
+  { label: "Blog", href: "/blog" },
   { label: "Join Our Buyers List", href: "/buyers-list" },
   { label: "Contact Us", href: "/contact" },
   { label: "Privacy Policy", href: "/privacy-policy" },

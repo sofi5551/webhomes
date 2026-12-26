@@ -55,6 +55,7 @@ const navLinks = [
   { label: "About", href: "/about-us" },
   { label: "Get My Offer", href: "/get-my-offer" },
   { label: "Join Our Buyers List", href: "/buyers-list" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
 
